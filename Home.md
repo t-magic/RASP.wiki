@@ -19,3 +19,5 @@ Welcome to the RASP wiki!
  1. 実費
  2. 運営費として会合時に1000円程度を集める。
 
+## 告知方法
+ 1. Doorkeeperなどで行う。
