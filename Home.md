@@ -1,11 +1,11 @@
 Welcome to the RASP wiki!
 ## すること
-1. mBotでロボットの勉強をする
+###　1. mBotでロボットの勉強をする
  1. mBotを買う。
  2. スマホやiPhoneで動かしてみる。
  3. PCでプログラムしてみる。
 
-2. Raspberru PiでAIの勉強をする。
+### 2. Raspberru PiでAIの勉強をする。
  1. 物体認識のために必要な機材を買う。
  2. Raspberry PiにOSをインストールする。
  3. Raspberry Piに必要なソフトをインストールする。
