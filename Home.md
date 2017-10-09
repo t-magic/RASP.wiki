@@ -1,6 +1,6 @@
 Welcome to the RASP wiki!
 ## すること
-###　1. mBotでロボットの勉強をする
+### 1. mBotでロボットの勉強をする
  1. mBotを買う。
  2. スマホやiPhoneで動かしてみる。
  3. PCでプログラムしてみる。
