@@ -1,4 +1,7 @@
 Welcome to the RASP wiki!
+## アンケート
+[アンケート](http://ec2-13-115-34-104.ap-northeast-1.compute.amazonaws.com/index.php/175572?lang=ja)
+
 ## すること
 ### 1. mBotでロボットの勉強をする
  1. mBotを買う。
