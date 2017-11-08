@@ -24,3 +24,8 @@ Welcome to the RASP wiki!
 
 ## 告知方法
  1. Doorkeeperなどで行う。
+
+---
+
+# 実施
+1. [2017年11月10日](2017_11_10)
