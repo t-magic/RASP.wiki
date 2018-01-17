@@ -7,3 +7,9 @@
 ![](https://blog-imgs-116.fc2.com/r/a/s/raspi10/201711100615290a5.jpg)
 
 ![](https://blog-imgs-116.fc2.com/r/a/s/raspi10/20171110061522572.jpg)
+
+* [AIY Projects adds natural human interaction to your Raspberry Pi](https://youtu.be/7WtSdWSv7uo)  
+   視聴回数 275,590 回, 3:00
+
+   ![](https://i.ytimg.com/vi/7WtSdWSv7uo/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDa0eluaBwKw-E4kADgOtJqYBtxBQ)
+
