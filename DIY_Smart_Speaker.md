@@ -10,7 +10,7 @@
 
 ---
 
-# youtube
+# YOUTUBE
 * [AIY Projects adds natural human interaction to your Raspberry Pi](https://youtu.be/7WtSdWSv7uo)  
    視聴回数 275,590 回, 3:00
 
@@ -21,5 +21,13 @@
    視聴回数 2,081 回, 28:54
 
    ![](https://i.ytimg.com/vi/jQK0VDWIzus/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBr8PHI0naGEKNDkYqSdBTUxJCSFA)
+
+---
+
+## Google Assistant on Raspberry Pi
+* [Google Assistant on Raspberry Pi](https://youtu.be/tt-gOQSYbcQ)  
+視聴回数 244,621 回, 7:43
+
+   ![](https://i.ytimg.com/vi/tt-gOQSYbcQ/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCq5ZoJSzKMuX0TcUQ-fvXF2KHAIA)
 
 
