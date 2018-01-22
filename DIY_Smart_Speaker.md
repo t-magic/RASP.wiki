@@ -16,6 +16,8 @@
 
    ![](https://i.ytimg.com/vi/7WtSdWSv7uo/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDa0eluaBwKw-E4kADgOtJqYBtxBQ)
 
+   * [Hacking the Google AIY Voice Kit – Part 1 – Putting it Together | DroneBot Workshop](https://dronebotworkshop.com/hacking-google-aiy-voice-kit-part-1/)
+
 ## 組み立て方からソフトウェアのインストールまで説明
 1. ★★★★★ [Hacking the Google AIY Voice Kit - Part 1](https://youtu.be/jQK0VDWIzus)  
    視聴回数 2,081 回, 28:54
@@ -30,6 +32,8 @@
 
    ![](https://i.ytimg.com/vi/tt-gOQSYbcQ/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCq5ZoJSzKMuX0TcUQ-fvXF2KHAIA)
 
-* [YouMagine – 3D Printed Google AIY Voice Kit by Noe + Pedro Ruiz – YouMagine 📱](https://www.youmagine.com/designs/3d-printed-google-aiy-voice-kit)
-* [Hacking the Google AIY Voice Kit – Part 1 – Putting it Together | DroneBot Workshop](https://dronebotworkshop.com/hacking-google-aiy-voice-kit-part-1/)
+# 3Dデータ
+* ["google aiy" 3D Models to Print - yeggi](http://www.yeggi.com/q/google+aiy/?s=tt)
+   * [YouMagine – 3D Printed Google AIY Voice Kit by Noe + Pedro Ruiz – YouMagine 📱](https://www.youmagine.com/designs/3d-printed-google-aiy-voice-kit)
+
 
