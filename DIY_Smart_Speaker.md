@@ -33,6 +33,8 @@
    ![](https://i.ytimg.com/vi/tt-gOQSYbcQ/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCq5ZoJSzKMuX0TcUQ-fvXF2KHAIA)
 
 * [日本語化できた！Cloud Speechのデモプログラム【Google AIY Voice Kit】](https://kureuetan.com/web/iot/4638/)
+* [Raspberry Pi | viより直感的！標準エディタ”nano”の使い方ガイド – たぷん日記](http://www.tapun.net/raspi/raspberry-pi-nano-guide)
+
 # 3Dデータ
 * ["google aiy" 3D Models to Print - yeggi](http://www.yeggi.com/q/google+aiy/?s=tt)
    * [YouMagine – 3D Printed Google AIY Voice Kit by Noe + Pedro Ruiz – YouMagine 📱](https://www.youmagine.com/designs/3d-printed-google-aiy-voice-kit)
