@@ -16,13 +16,13 @@
 
    ![](https://i.ytimg.com/vi/7WtSdWSv7uo/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDa0eluaBwKw-E4kADgOtJqYBtxBQ)
 
-   * [Hacking the Google AIY Voice Kit – Part 1 – Putting it Together | DroneBot Workshop](https://dronebotworkshop.com/hacking-google-aiy-voice-kit-part-1/)
-
 ## 組み立て方からソフトウェアのインストールまで説明
 1. ★★★★★ [Hacking the Google AIY Voice Kit - Part 1](https://youtu.be/jQK0VDWIzus)  
    視聴回数 2,081 回, 28:54
 
    ![](https://i.ytimg.com/vi/jQK0VDWIzus/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBr8PHI0naGEKNDkYqSdBTUxJCSFA)
+
+   * [Hacking the Google AIY Voice Kit – Part 1 – Putting it Together | DroneBot Workshop](https://dronebotworkshop.com/hacking-google-aiy-voice-kit-part-1/)
 
 ---
 
