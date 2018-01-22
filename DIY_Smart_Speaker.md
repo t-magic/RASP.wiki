@@ -35,5 +35,6 @@
 # 3Dデータ
 * ["google aiy" 3D Models to Print - yeggi](http://www.yeggi.com/q/google+aiy/?s=tt)
    * [YouMagine – 3D Printed Google AIY Voice Kit by Noe + Pedro Ruiz – YouMagine 📱](https://www.youmagine.com/designs/3d-printed-google-aiy-voice-kit)
+   * [AIY Voice Meeseeks Box by dfoles - Thingiverse](https://www.thingiverse.com/thing:2311564)
 
 
